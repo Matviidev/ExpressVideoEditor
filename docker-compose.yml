@@ -1,0 +1,11 @@
+
+version: '3.8'
+
+services:
+  video-editor-express:
+    build: .
+    ports:
+      - "8060:8060"
+    environment:
+      NODE_ENV: development
+      PORT: 8060
